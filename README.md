@@ -1,6 +1,6 @@
 ### Hi there 👋, I'm Katya
 
-## I'm a FullStack Engineer (Node.js | Nest.js | React | Vue | Go)
+## I'm a FullStack Engineer (Node.js | Nest.js | Go | React)
 
 - 💪 I love writing code and solving complex problems  
 - 🎨 I enjoy painting and playing the piano  
